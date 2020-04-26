@@ -1,1 +1,1 @@
-An action on a system, but it does not depend on it.
+An action on a system that does not depend on the system.
